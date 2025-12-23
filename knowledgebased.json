@@ -1,0 +1,226 @@
+{
+    "menu": {
+        "pizzas": [
+            {
+                "name": "Margherita",
+                "sizes": {
+                    "Small": 8.99,
+                    "Medium": 10.99,
+                    "Large": 12.99
+                },
+                "description": "Classic tomato sauce and mozzarella cheese.",
+                "ingredients": [
+                    "Tomato Sauce",
+                    "Mozzarella",
+                    "Basil"
+                ]
+            },
+            {
+                "name": "Pepperoni Lover's",
+                "sizes": {
+                    "Small": 11.99,
+                    "Medium": 13.99,
+                    "Large": 15.99
+                },
+                "description": "Loaded with pepperoni and mozzarella.",
+                "ingredients": [
+                    "Tomato Sauce",
+                    "Mozzarella",
+                    "Pepperoni"
+                ]
+            },
+            {
+                "name": "Super Supreme",
+                "sizes": {
+                    "Small": 14.99,
+                    "Medium": 16.99,
+                    "Large": 18.99
+                },
+                "description": "The ultimate mix of meats and veggies.",
+                "ingredients": [
+                    "Tomato Sauce",
+                    "Mozzarella",
+                    "Pepperoni",
+                    "Ham",
+                    "Beef",
+                    "Sausage",
+                    "Onions",
+                    "Green Peppers",
+                    "Mushrooms",
+                    "Black Olives"
+                ]
+            },
+            {
+                "name": "Veggie Lover's",
+                "sizes": {
+                    "Small": 12.99,
+                    "Medium": 14.99,
+                    "Large": 16.99
+                },
+                "description": "Packed with fresh vegetables.",
+                "ingredients": [
+                    "Tomato Sauce",
+                    "Mozzarella",
+                    "Mushrooms",
+                    "Onions",
+                    "Green Peppers",
+                    "Tomatoes",
+                    "Black Olives"
+                ]
+            },
+            {
+                "name": "Meat Lover's",
+                "sizes": {
+                    "Small": 13.99,
+                    "Medium": 15.99,
+                    "Large": 17.99
+                },
+                "description": "Packed with pepperoni, Italian sausage, ham, bacon, seasoned pork and beef.",
+                "ingredients": [
+                    "Tomato Sauce",
+                    "Mozzarella",
+                    "Pepperoni",
+                    "Sausage",
+                    "Ham",
+                    "Bacon",
+                    "Pork",
+                    "Beef"
+                ]
+            }
+        ],
+        "starters": [
+            {
+                "name": "Breadsticks",
+                "sizes": {
+                    "5 pcs": 5.99,
+                    "10 pcs": 10.99
+                },
+                "description": "Crispy on the outside, soft on the inside."
+            },
+            {
+                "name": "Cheese Sticks",
+                "sizes": {
+                    "5 pcs": 6.99,
+                    "10 pcs": 12.99
+                },
+                "description": "Breadsticks smothered in mozzarella cheese."
+            },
+            {
+                "name": "Wings",
+                "sizes": {
+                    "6 pcs": 7.99,
+                    "12 pcs": 13.99,
+                    "18 pcs": 19.99
+                },
+                "flavors": [
+                    "Buffalo",
+                    "BBQ",
+                    "Lemon Pepper",
+                    "Garlic Parmesan"
+                ]
+            },
+            {
+                "name": "Garlic Knots",
+                "sizes": {
+                    "5 pcs": 4.99,
+                    "10 pcs": 8.99
+                },
+                "description": "Oven-baked dough knots tossed in garlic buttery blend."
+            }
+        ],
+        "drinks": [
+            {
+                "name": "Pepsi",
+                "sizes": {
+                    "Small": 1.99,
+                    "Medium": 2.49,
+                    "Large": 2.99
+                }
+            },
+            {
+                "name": "Diet Pepsi",
+                "sizes": {
+                    "Small": 1.99,
+                    "Medium": 2.49,
+                    "Large": 2.99
+                }
+            },
+            {
+                "name": "Mountain Dew",
+                "sizes": {
+                    "Small": 1.99,
+                    "Medium": 2.49,
+                    "Large": 2.99
+                }
+            },
+            {
+                "name": "Sierra Mist",
+                "sizes": {
+                    "Small": 1.99,
+                    "Medium": 2.49,
+                    "Large": 2.99
+                }
+            },
+            {
+                "name": "Water",
+                "sizes": {
+                    "Small": 1.49,
+                    "Medium": 1.99,
+                    "Large": 2.49
+                }
+            }
+        ],
+        "desserts": [
+            {
+                "name": "Cinnabon Mini Rolls",
+                "sizes": {
+                    "4 pcs": 5.99,
+                    "10 pcs": 9.99
+                }
+            },
+            {
+                "name": "Chocolate Chip Cookie",
+                "sizes": {
+                    "Single": 5.99,
+                    "Family Size": 8.99
+                }
+            },
+            {
+                "name": "Triple Chocolate Brownie",
+                "sizes": {
+                    "Single": 6.99
+                },
+                "description": "Rich, fudgy brownie made with three types of chocolate."
+            }
+        ]
+    },
+    "deals": [
+        {
+            "name": "Big Dinner Box",
+            "price": 24.99,
+            "description": "2 medium 1-topping pizzas, 5 breadsticks, and your choice of pasta or wings."
+        },
+        {
+            "name": "Triple Treat Box",
+            "price": 29.99,
+            "description": "2 medium 1-topping pizzas, 5 breadsticks, and 10 Cinnabon Mini Rolls."
+        }
+    ],
+    "store_info": {
+        "hours": "10:00 AM - 11:00 PM",
+        "delivery_fee": 3.99,
+        "delivery_time_estimate": "30-45 minutes",
+        "seating_capacity": "We have a spacious dining hall that seats up to 50 people.",
+        "service_options": [
+            "Dining In",
+            "Takeaway",
+            "Delivery"
+        ]
+    },
+    "policies": {
+        "returns": "Due to food safety regulations, we cannot accept returns on food items once they have been delivered or picked up. If you are unsatisfied with the quality, please contact us immediately.",
+        "refunds": "Refunds are processed for missing, incorrect, or unsatisfactory items. Please report any issues to our support team within 1 hour of delivery. Refunds may take 3-5 business days to process.",
+        "cancellation": "Orders can be cancelled within 5 minutes of placing them. After that, preparation may have started.",
+        "shipping": "Delivery is available within a 5-mile radius. The delivery fee is $3.99, and the estimated time is 30-45 minutes."
+    }
+}
